@@ -1,0 +1,5 @@
+Enter exam score #1: 90
+Enter exam score #2: 95
+Enter exam score #3: 86
+Average = 90.3
+Letter Grade = A
